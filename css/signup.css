@@ -1,0 +1,287 @@
+/* ==========================================
+   PORTAL LAYOUT & DECORATIONS
+   ========================================== */
+.portal-main {
+  position: relative;
+  min-height: calc(100vh - var(--nav-height));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 60px 0;
+  margin-top: var(--nav-height);
+  background-color: var(--bg-primary);
+}
+
+.portal-bg-decorations {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.glow-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.12;
+}
+
+.orb-1 {
+  width: 350px;
+  height: 350px;
+  background-color: var(--color-primary);
+  top: -50px;
+  left: 10%;
+  animation: floatOrb1 15s infinite alternate ease-in-out;
+}
+
+.orb-2 {
+  width: 400px;
+  height: 400px;
+  background-color: var(--color-secondary);
+  bottom: -100px;
+  right: 10%;
+  animation: floatOrb2 18s infinite alternate ease-in-out;
+}
+
+@keyframes floatOrb1 {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(60px, 40px) scale(1.15); }
+}
+
+@keyframes floatOrb2 {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(-80px, -50px) scale(0.9); }
+}
+
+.portal-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 0 24px;
+}
+
+/* ==========================================
+   GLASS CARD & FORM ELEMENTS
+   ========================================== */
+.signup-card {
+  width: 100%;
+  max-width: 500px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.portal-header {
+  text-align: center;
+}
+
+.portal-header h2 {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+  background: var(--gradient-text);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.portal-header p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.portal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.portal-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.portal-form-group label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.input-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.portal-input {
+  width: 100%;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--glass-border);
+  color: var(--text-primary);
+  padding: 12px 16px 12px 42px;
+  border-radius: var(--border-radius-sm);
+  font-size: 0.92rem;
+  transition: border var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.portal-input:focus {
+  border-color: var(--color-primary);
+  background: var(--bg-secondary);
+  box-shadow: 0 0 0 3px rgba(var(--color-primary-rgb), 0.1);
+}
+
+/* Validation styling status classes */
+.portal-input.valid {
+  border-color: var(--color-secondary);
+  box-shadow: 0 0 0 3px rgba(var(--color-secondary-rgb), 0.1);
+}
+
+.portal-input.invalid {
+  border-color: var(--color-danger);
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.validation-helper {
+  font-size: 0.8rem;
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+.validation-helper.error {
+  color: var(--color-danger);
+}
+
+.validation-helper.success {
+  color: var(--color-secondary);
+}
+
+.password-toggle-eye {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+.password-toggle-eye:hover {
+  color: var(--text-primary);
+}
+
+.terms-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-top: 5px;
+}
+
+.terms-wrapper input[type="checkbox"] {
+  margin-top: 3px;
+  cursor: pointer;
+}
+
+.portal-link {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.portal-link:hover {
+  text-decoration: underline;
+}
+
+.portal-submit-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  font-size: 0.95rem;
+}
+
+/* ==========================================
+   DIVIDER & SOCIAL MEDIA SIGNUP
+   ========================================== */
+.portal-divider {
+  text-align: center;
+  position: relative;
+  margin: 10px 0;
+}
+
+.portal-divider::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background-color: var(--glass-border);
+  z-index: 1;
+}
+
+.portal-divider span {
+  position: relative;
+  z-index: 2;
+  background-color: var(--bg-secondary);
+  padding: 0 15px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* Adjust divider background inside the glass card theme */
+html[data-theme="dark"] .portal-divider span {
+  background-color: #111827; /* Matching dark card background */
+}
+html[data-theme="light"] .portal-divider span {
+  background-color: #fff;
+}
+
+.social-portal-btns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.social-btn {
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.88rem;
+}
+
+.portal-footer-text {
+  text-align: center;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+/* ==========================================
+   RESPONSIVENESS (PORTAL PAGES)
+   ========================================== */
+@media (max-width: 480px) {
+  .signup-card {
+    padding: 24px 16px;
+  }
+  .social-portal-btns {
+    grid-template-columns: 1fr;
+  }
+}

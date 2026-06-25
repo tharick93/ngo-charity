@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NGO Admin Dashboard | Stackly Foundation</title>
+  <meta name="description" content="Access Stackly Foundation's central auditing panel. Manage campaigns, register events, and coordinate global volunteers.">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Global Stylesheet -->
+  <link rel="stylesheet" href="css/global.css">
+  <!-- Page Specific Stylesheet -->
+  <link rel="stylesheet" href="css/admin-dashboard.css">
+</head>
+<body>
+  <!-- Page Loader -->
+  <div id="loader-wrapper">
+    <div class="loader-spinner"></div>
+    <div class="loader-logo">Stackly Foundation</div>
+  </div>
+
+  <!-- Dashboard Container -->
+  <div class="dashboard-wrapper">
+    <!-- Sidebar Navigation -->
+    <aside class="db-sidebar">
+      <div class="sidebar-brand">
+        <a href="index.html">
+          <i class="fa-solid fa-hands-holding-child"></i>
+          <span>Stackly Central</span>
+        </a>
+      </div>
+      <nav class="sidebar-nav-menu">
+        <button class="db-nav-link active" data-tab="overview"><i class="fa-solid fa-chart-pie"></i> Audit Center</button>
+        <button class="db-nav-link" data-tab="users"><i class="fa-solid fa-users"></i> Users</button>
+        <button class="db-nav-link" data-tab="volunteers"><i class="fa-solid fa-people-carry-box"></i> Volunteers</button>
+        <button class="db-nav-link" data-tab="campaigns"><i class="fa-solid fa-layer-group"></i> Campaigns</button>
+        <button class="db-nav-link" data-tab="events"><i class="fa-solid fa-calendar-check"></i> Events</button>
+        <button class="db-nav-link" data-tab="reports"><i class="fa-solid fa-file-invoice-dollar"></i> Reports</button>
+      </nav>
+      <div class="sidebar-footer">
+        <button class="db-nav-link theme-toggle-sidebar" id="sidebar-theme-toggle"><i class="fa-solid fa-circle-half-stroke"></i> Theme</button>
+<button class="db-nav-link logout-btn" id="db-logout-btn" onclick="window.location.href='login.html'">
+  <i class="fa-solid fa-sign-out-alt"></i> Logout
+</button>
+      </div>
+    </aside>
+
+    <!-- Main Content Panel -->
+    <main class="db-main-content">
+      <!-- Mobile Header Bar -->
+      <header class="db-mobile-header">
+        <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle Sidebar"><i class="fa-solid fa-bars"></i></button>
+        <span class="mobile-header-brand">Admin Console</span>
+        <button id="mobile-theme-toggle" class="mobile-theme-btn" aria-label="Toggle Theme"><i class="fa-solid fa-moon"></i></button>
+      </header>
+
+      <!-- Panel: Overview -->
+      <section class="db-panel active" id="panel-overview">
+        <!-- Welcome Banner -->
+        <div class="db-banner glass-card reveal-on-scroll">
+          <div class="banner-text">
+            <h2>Stackly Central Console</h2>
+            <p>Welcome, Administrator. Global field systems are operating at 100% capacity. Audit trails verified.</p>
+          </div>
+          <div class="banner-badge-box floating-element">
+            <i class="fa-solid fa-screwdriver-wrench banner-badge-icon"></i>
+          </div>
+        </div>
+
+        <!-- Stats counters -->
+        <div class="admin-stats-grid">
+          <div class="glass-card stat-metric-card reveal-on-scroll">
+            <div class="metric-header">
+              <span>Total Donations</span>
+              <i class="fa-solid fa-wallet metric-icon"></i>
+            </div>
+            <h3>$2.4M</h3>
+            <p>+12% compared to last quarter</p>
+          </div>
+          <div class="glass-card stat-metric-card reveal-on-scroll reveal-delay-1">
+            <div class="metric-header">
+              <span>Total Volunteers</span>
+              <i class="fa-solid fa-users-line metric-icon"></i>
+            </div>
+            <h3>15.4K</h3>
+            <p>+85 new volunteers this week</p>
+          </div>
+          <div class="glass-card stat-metric-card reveal-on-scroll reveal-delay-2">
+            <div class="metric-header">
+              <span>Total Campaigns</span>
+              <i class="fa-solid fa-flag metric-icon"></i>
+            </div>
+            <h3>12</h3>
+            <p>8 active, 4 completed</p>
+          </div>
+        </div>
+
+        <!-- Donation Analytics Charts (CSS/SVG based) -->
+        <div class="admin-charts-grid reveal-on-scroll">
+          <div class="glass-card chart-card">
+            <h3><i class="fa-solid fa-chart-line"></i> Donation Analytics (Monthly Inflow)</h3>
+            <div class="svg-chart-wrapper">
+              <svg viewBox="0 0 500 200" class="svg-line-chart" aria-label="Donation growth line chart">
+                <!-- Grid Lines -->
+                <line x1="40" y1="20" x2="480" y2="20" stroke="rgba(255,255,255,0.06)" />
+                <line x1="40" y1="70" x2="480" y2="70" stroke="rgba(255,255,255,0.06)" />
+                <line x1="40" y1="120" x2="480" y2="120" stroke="rgba(255,255,255,0.06)" />
+                <line x1="40" y1="170" x2="480" y2="170" stroke="rgba(255,255,255,0.1)" />
+                
+                <!-- Polyline Graph path -->
+                <polyline fill="none" stroke="var(--color-primary)" stroke-width="3" points="
+                  40,160 
+                  110,130 
+                  180,140 
+                  250,90 
+                  320,110 
+                  390,50 
+                  480,40" />
+                
+                <!-- Overlay markers -->
+                <circle cx="40" cy="160" r="5" fill="var(--color-primary)" />
+                <circle cx="110" cy="130" r="5" fill="var(--color-primary)" />
+                <circle cx="180" cy="140" r="5" fill="var(--color-primary)" />
+                <circle cx="250" cy="90" r="5" fill="var(--color-primary)" />
+                <circle cx="320" cy="110" r="5" fill="var(--color-primary)" />
+                <circle cx="390" cy="50" r="5" fill="var(--color-primary)" />
+                <circle cx="480" cy="40" r="5" fill="var(--color-primary)" />
+              </svg>
+              <div class="chart-labels">
+                <span>Jan</span>
+                <span>Feb</span>
+                <span>Mar</span>
+                <span>Apr</span>
+                <span>May</span>
+                <span>Jun</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Admin Profile -->
+        <div class="glass-card admin-profile-card reveal-on-scroll">
+          <h3><i class="fa-solid fa-user-shield"></i> Admin Profile</h3>
+          <div class="admin-profile-details">
+            <div class="admin-avatar"><i class="fa-solid fa-user-astronaut"></i></div>
+            <div>
+              <h4>Administrator Central</h4>
+              <p>Role: <strong>Global Systems Manager</strong></p>
+              <p>Permissions: <strong>Read/Write/Verify</strong></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Panel: User Management -->
+      <section class="db-panel" id="panel-users">
+        <div class="panel-header">
+          <h2>User Management</h2>
+          <p>View registered donor accounts and audit credentials.</p>
+        </div>
+        <div class="glass-card table-card">
+          <div class="table-responsive">
+            <table class="db-table" id="users-management-table">
+              <thead>
+                <tr>
+                  <th>User Name</th>
+                  <th>Email</th>
+                  <th>Total Contributed</th>
+                  <th>Role status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr id="user-row-1">
+                  <td>Jane Doe</td>
+                  <td>jane@domain.com</td>
+                  <td>$200.00</td>
+                  <td><span class="status-tag success">Donor</span></td>
+                  <td><button class="btn-invoice btn-delete" data-target-row="user-row-1"><i class="fa-solid fa-trash"></i> Remove</button></td>
+                </tr>
+                <tr id="user-row-2">
+                  <td>John Reynolds</td>
+                  <td>john@bluecap.com</td>
+                  <td>$1,500.00</td>
+                  <td><span class="status-tag success">Corporate Partner</span></td>
+                  <td><button class="btn-invoice btn-delete" data-target-row="user-row-2"><i class="fa-solid fa-trash"></i> Remove</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Panel: Volunteer Management -->
+      <section class="db-panel" id="panel-volunteers">
+        <div class="panel-header">
+          <h2>Volunteer Applications</h2>
+          <p>Approve or deny applications for active field missions.</p>
+        </div>
+        <div class="glass-card table-card">
+          <div class="table-responsive">
+            <table class="db-table" id="volunteers-table">
+              <thead>
+                <tr>
+                  <th>Applicant Name</th>
+                  <th>Mission Skill</th>
+                  <th>Location</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr id="vol-row-1">
+                  <td>Dr. Lisa Chen</td>
+                  <td>Emergency Medicine</td>
+                  <td>Nairobi Depots</td>
+                  <td><span class="status-tag warning" id="vol-status-1">Pending</span></td>
+                  <td>
+                    <button class="btn-invoice btn-approve" data-status-id="vol-status-1" data-row-id="vol-row-1"><i class="fa-solid fa-check"></i> Approve</button>
+                    <button class="btn-invoice btn-delete" data-target-row="vol-row-1"><i class="fa-solid fa-xmark"></i> Reject</button>
+                  </td>
+                </tr>
+                <tr id="vol-row-2">
+                  <td>Alex Rivera</td>
+                  <td>Secondary Teaching</td>
+                  <td>Turkana Hubs</td>
+                  <td><span class="status-tag success" id="vol-status-2">Approved</span></td>
+                  <td>
+                    <button class="btn-invoice btn-delete" data-target-row="vol-row-2"><i class="fa-solid fa-trash"></i> Delete Record</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Panel: Campaign Management -->
+      <section class="db-panel" id="panel-campaigns">
+        <div class="panel-header">
+          <h2>Campaign Management</h2>
+          <p>Create or audit existing fundraising initiatives.</p>
+        </div>
+        <div class="glass-card table-card">
+          <div class="table-responsive">
+            <table class="db-table">
+              <thead>
+                <tr>
+                  <th>Campaign Cause</th>
+                  <th>Target Sum</th>
+                  <th>Amount Raised</th>
+                  <th>Progress</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Scholarship Fund 2026</td>
+                  <td>$20,000</td>
+                  <td>$14,400</td>
+                  <td>
+                    <div class="progress-bar-container" style="width: 100px;">
+                      <div class="progress-bar-fill" style="width: 72%;"></div>
+                    </div>
+                  </td>
+                  <td><button class="btn-invoice"><i class="fa-solid fa-edit"></i> Edit</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Panel: Event Management -->
+      <section class="db-panel" id="panel-events">
+        <div class="panel-header">
+          <h2>Event Scheduler</h2>
+          <p>Add new events to the main Stackly Calendar.</p>
+        </div>
+        <div class="admin-event-grid">
+          <!-- Add Event Form -->
+          <div class="glass-card event-creator-card">
+            <h3><i class="fa-solid fa-plus-circle"></i> Create Event</h3>
+            <form class="event-creator-form" id="event-creator-form">
+              <div class="event-form-group">
+                <label for="event-title">Event Title</label>
+                <input type="text" id="event-title" class="settings-input" placeholder="e.g. Charity Run" required>
+              </div>
+              <div class="event-form-group">
+                <label for="event-date">Date</label>
+                <input type="date" id="event-date" class="settings-input" required>
+              </div>
+              <button type="submit" class="btn-primary">Deploy Event</button>
+            </form>
+          </div>
+
+          <!-- Existing Events List -->
+          <div class="glass-card events-list-card">
+            <h3>Existing Scheduled Events</h3>
+            <div class="db-events-list" id="admin-events-list">
+              <div class="event-row-card" id="admin-event-1">
+                <div class="event-row-date">
+                  <span class="day">12</span>
+                  <span class="month">Jul</span>
+                </div>
+                <div class="event-row-info">
+                  <h3>Annual Charity Marathon</h3>
+                  <button class="btn-invoice btn-delete" data-target-row="admin-event-1"><i class="fa-solid fa-trash"></i> Cancel Event</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Panel: Reports Section -->
+      <section class="db-panel" id="panel-reports">
+        <div class="panel-header">
+          <h2>Central Reports & Audits</h2>
+          <p>Download official balance ledgers, audit statements, and volunteer rosters.</p>
+        </div>
+        <div class="reports-list-grid">
+          <div class="glass-card report-download-card reveal-on-scroll">
+            <i class="fa-solid fa-file-pdf report-pdf-icon"></i>
+            <h4>Annual Audit Statement 2025</h4>
+            <p>Detailed programmatic spending analysis.</p>
+<button class="btn-primary report-dl-btn" onclick="window.location.href='404.html'">
+  <i class="fa-solid fa-download"></i> Download PDF
+</button>
+          </div>
+          <div class="glass-card report-download-card reveal-on-scroll reveal-delay-1">
+            <i class="fa-solid fa-file-excel report-excel-icon"></i>
+            <h4>Global Volunteer Roster Q2</h4>
+            <p>Complete record of active volunteers.</p>
+<button class="btn-primary report-dl-btn" onclick="window.location.href='404.html'">
+  <i class="fa-solid fa-download"></i> Download CSV
+</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Global JavaScript -->
+  <script src="js/global.js"></script>
+  <!-- Page Specific JavaScript -->
+  <script src="js/admin-dashboard.js"></script>
+</body>
+</html>

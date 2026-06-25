@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join Us | Sign Up | Stackly Foundation</title>
+  <meta name="description" content="Create a Stackly Foundation account. Join as a donor, volunteer, or partner and track your social impact indices.">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Global Stylesheet -->
+  <link rel="stylesheet" href="css/global.css">
+  <!-- Page Specific Stylesheet -->
+  <link rel="stylesheet" href="css/signup.css">
+</head>
+<body>
+  <!-- Page Loader -->
+  <div id="loader-wrapper">
+    <div class="loader-spinner"></div>
+    <div class="loader-logo">Stackly Foundation</div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="navbar-header">
+    <div class="navbar-container">
+      <a href="index.html" class="navbar-brand" aria-label="Stackly Foundation Home">
+        <i class="fa-solid fa-hands-holding-child"></i>
+        <span class="navbar-logo-text">Stackly</span>
+      </a>
+      
+      <nav class="navbar-nav">
+        <ul class="nav-menu" id="navbar-nav-menu">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="donation.html" class="nav-link">Donation</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+          <li class="nav-item"><a href="signup.html" class="nav-link active">Sign Up</a></li>
+   
+        </ul>
+      </nav>
+
+      <div class="navbar-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+          <i class="fa-solid fa-sun"></i>
+        </button>
+        <a href="login.html" class="nav-cta-btn">Login</a>
+        <button class="hamburger" id="hamburger-menu" aria-label="Toggle Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="portal-main">
+    <div class="portal-bg-decorations">
+      <div class="glow-orb orb-1"></div>
+      <div class="glow-orb orb-2"></div>
+    </div>
+    
+    <div class="container portal-container">
+      <div class="glass-card signup-card reveal-on-scroll">
+        <div class="portal-header">
+          <h2>Create Your Account</h2>
+          <p>Join Stackly Foundation to manage your donations and track your volunteer activities.</p>
+        </div>
+        
+        <form class="portal-form" id="signup-form-element">
+          <!-- Full Name -->
+          <div class="portal-form-group">
+            <label for="signup-name">Full Name</label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-user input-icon"></i>
+              <input type="text" id="signup-name" class="portal-input" placeholder="Enter your full name" required>
+            </div>
+          </div>
+          <!-- Email -->
+          <div class="portal-form-group">
+            <label for="signup-email">Email Address</label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-envelope input-icon"></i>
+              <input type="email" id="signup-email" class="portal-input" placeholder="Enter your email" required>
+            </div>
+            <span class="validation-helper" id="email-helper"></span>
+          </div>
+          <!-- Phone Number -->
+          <div class="portal-form-group">
+            <label for="signup-phone">Phone Number</label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-phone input-icon"></i>
+              <input type="tel" id="signup-phone" class="portal-input" placeholder="e.g. +1 555-0199" required>
+            </div>
+          </div>
+          <!-- Password -->
+          <div class="portal-form-group">
+            <label for="signup-password">Password</label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-lock input-icon"></i>
+              <input type="password" id="signup-password" class="portal-input" placeholder="Min. 8 characters" required>
+              <button type="button" class="password-toggle-eye" aria-label="Toggle password visibility"><i class="fa-solid fa-eye-slash"></i></button>
+            </div>
+            <span class="validation-helper" id="password-helper"></span>
+          </div>
+          <!-- Confirm Password -->
+          <div class="portal-form-group">
+            <label for="signup-confirm-password">Confirm Password</label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-circle-check input-icon"></i>
+              <input type="password" id="signup-confirm-password" class="portal-input" placeholder="Confirm your password" required>
+            </div>
+            <span class="validation-helper" id="confirm-password-helper"></span>
+          </div>
+          <!-- Terms Checkbox -->
+          <div class="terms-wrapper">
+            <input type="checkbox" id="signup-terms" required>
+            <label for="signup-terms">I agree to the <a href="404.html" class="portal-link">Terms of Service</a> & <a href="404.html" class="portal-link">Privacy Policy</a></label>
+          </div>
+          <!-- Submit Button -->
+          <button type="submit" class="btn-primary portal-submit-btn">Register Account</button>
+        </form>
+
+        <div class="portal-divider">
+          <span>Or sign up with</span>
+        </div>
+
+        <div class="social-portal-btns">
+          <a href="404.html" class="btn-secondary social-btn">
+  <i class="fa-brands fa-google"></i> Google
+</a>
+
+<a href="404.html" class="btn-secondary social-btn">
+  <i class="fa-brands fa-facebook"></i> Facebook
+</a>
+        </div>
+
+        <div class="portal-footer-text">
+          <span>Already have an account?</span>
+          <a href="login.html" class="portal-link">Log In here</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-main">
+    <div class="footer-container">
+      <div class="footer-brand-section">
+        <a href="index.html" class="footer-brand">
+          <i class="fa-solid fa-hands-holding-child"></i>
+          <span class="navbar-logo-text">Stackly</span>
+        </a>
+        <p class="footer-desc">Empowering underprivileged families and building resilient communities through education, emergency healthcare, and clean nutrition.</p>
+        <div class="footer-socials">
+          <a href="404.html" class="footer-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="404.html" class="footer-social-link" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="404.html" class="footer-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="404.html" class="footer-social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h4 class="footer-title">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Our Services</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4 class="footer-title">Causes</h4>
+        <ul class="footer-links">
+          <li><a href="donation.html">Education Funds</a></li>
+          <li><a href="donation.html">Disaster Relief</a></li>
+          <li><a href="donation.html">Food Distribution</a></li>
+          <li><a href="donation.html">Healthcare Support</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column footer-newsletter-section">
+        <h4 class="footer-title">Newsletter</h4>
+        <p class="footer-newsletter-text">Stay updated on our latest impacts and volunteer opportunities.</p>
+        <form class="footer-newsletter-form" id="newsletter-form">
+          <input type="email" class="footer-newsletter-input" placeholder="Your email address" aria-label="Your email address" required>
+          <button type="submit" class="footer-newsletter-btn" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Stackly Foundation. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="404.html">Privacy Policy</a>
+        <a href="404.html">Terms & Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global JavaScript -->
+  <script src="js/global.js"></script>
+  <!-- Page Specific JavaScript -->
+  <script src="js/signup.js"></script>
+</body>
+</html>

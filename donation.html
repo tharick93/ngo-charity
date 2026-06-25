@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donation Center | Stackly Foundation</title>
+  <meta name="description" content="Support Stackly Foundation's urgent humanitarian campaigns. Make a one-time or monthly secure donation to save lives and empower communities.">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Global Stylesheet -->
+  <link rel="stylesheet" href="css/global.css">
+  <!-- Page Specific Stylesheet -->
+  <link rel="stylesheet" href="css/donation.css">
+</head>
+<body>
+  <!-- Page Loader -->
+  <div id="loader-wrapper">
+    <div class="loader-spinner"></div>
+    <div class="loader-logo">Stackly Foundation</div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="navbar-header">
+    <div class="navbar-container">
+      <a href="index.html" class="navbar-brand" aria-label="Stackly Foundation Home">
+        <i class="fa-solid fa-hands-holding-child"></i>
+        <span class="navbar-logo-text">Stackly</span>
+      </a>
+      
+      <nav class="navbar-nav">
+        <ul class="nav-menu" id="navbar-nav-menu">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="donation.html" class="nav-link active">Donation</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+          <li class="nav-item"><a href="signup.html" class="nav-link">Sign Up</a></li>
+    
+        </ul>
+      </nav>
+
+      <div class="navbar-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+          <i class="fa-solid fa-sun"></i>
+        </button>
+        <a href="login.html" class="nav-cta-btn">Login</a>
+        <button class="hamburger" id="hamburger-menu" aria-label="Toggle Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Section 1: Hero Banner -->
+    <section class="donation-hero-section">
+      <div class="donation-hero-container reveal-on-scroll">
+        <h1>Support Our Mission</h1>
+        <p>Your contribution directly provides nourishment, classrooms, emergency surgery, and clean water to families in need.</p>
+        <div class="breadcrumbs">
+          <a href="index.html">Home</a> <i class="fa-solid fa-chevron-right"></i> <span>Donation</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Donation Impact Counter & Calculator (One-time/Monthly) -->
+    <section class="donation-calculator-section container">
+      <div class="calc-grid">
+        <div class="calc-form-box glass-card reveal-on-scroll">
+          <div class="frequency-toggle-wrapper">
+            <button class="freq-btn active" id="freq-one-time">One-Time</button>
+            <button class="freq-btn" id="freq-monthly">Monthly</button>
+          </div>
+          <div class="amount-presets">
+            <button class="preset-btn active" data-amount="25">$25</button>
+            <button class="preset-btn" data-amount="50">$50</button>
+            <button class="preset-btn" data-amount="100">$100</button>
+            <button class="preset-btn" data-amount="250">$250</button>
+          </div>
+          <div class="custom-amount-wrapper">
+            <span class="currency-indicator">$</span>
+            <input type="number" id="custom-amount-input" class="custom-amount-input" placeholder="Custom Amount" min="5" value="25" aria-label="Custom donation amount">
+          </div>
+          <div class="impact-statement">
+            <i class="fa-solid fa-lightbulb"></i>
+            <p id="donation-impact-text">This $25 contribution will supply dry grains and nutritional lunches to 12 children for a whole month.</p>
+          </div>
+          <button id="donate-action-btn" class="btn-primary donate-submit-btn">Proceed to Secure Donation</button>
+        </div>
+        <div class="calc-impact-details reveal-on-scroll reveal-delay-2">
+          <span class="section-subtitle">Why Donate?</span>
+          <h2>Every Penny Matters</h2>
+          <p>We work with maximum efficiency, keeping our management and administrative costs below 8% of all donation inflows. Over 92% of your support goes straight into field delivery.</p>
+          <div class="calculator-impact-list">
+            <div class="impact-item-detail">
+              <i class="fa-solid fa-circle-check"></i>
+              <div>
+                <h4>$50 Donation</h4>
+                <p>Purchases complete school gear packs (uniforms, bags, pencils) for 3 elementary youths.</p>
+              </div>
+            </div>
+            <div class="impact-item-detail">
+              <i class="fa-solid fa-circle-check"></i>
+              <div>
+                <h4>$150 Donation</h4>
+                <p>Covers clean water logistics and pipes for 8 village residents.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Emergency Fundraising & Campaigns Grid (Includes Section 6: Campaign Cards, Section 7: Donation Progress Bars) -->
+    <section class="emergency-campaign-section">
+      <div class="container emergency-grid">
+        <div class="emergency-details reveal-on-scroll">
+          <span class="emergency-alert-tag"><i class="fa-solid fa-triangle-exclamation"></i> Emergency Alert</span>
+          <h2>Drought Relief Campaign 2026</h2>
+          <p>Drought in East Africa has placed over 20,000 households at high nutritional risk. We are dispatching relief food and water tankers, but resources are limited. Help us scale response immediately.</p>
+          <div class="countdown-wrapper">
+            <div class="countdown-unit">
+              <span class="countdown-val" id="countdown-days">08</span>
+              <span class="countdown-label">Days</span>
+            </div>
+            <div class="countdown-unit">
+              <span class="countdown-val" id="countdown-hours">14</span>
+              <span class="countdown-label">Hrs</span>
+            </div>
+            <div class="countdown-unit">
+              <span class="countdown-val" id="countdown-mins">32</span>
+              <span class="countdown-label">Mins</span>
+            </div>
+          </div>
+        </div>
+        <div class="emergency-progress glass-card reveal-on-scroll reveal-delay-2">
+          <h3>Relief Progress Status</h3>
+          <p>Funding required to commission 15 emergency water tankers.</p>
+          <div class="progress-bar-container">
+            <div class="progress-bar-fill" style="width: 62%;"></div>
+          </div>
+          <div class="emergency-funding-labels">
+            <span>Raised: <strong>$18,600</strong></span>
+            <span>Goal: <strong>$30,000</strong></span>
+          </div>
+          <a href="404.html" class="btn-primary emergency-action-btn">Back Relief Campaign</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Campaign Cards & Progress Bars -->
+    <section class="campaigns-grid-section container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-subtitle">Active Initiatives</span>
+        <h2 class="section-title">Support a Specific Cause</h2>
+        <p class="section-desc">You can direct your donation to any of our primary field programs listed below.</p>
+      </div>
+      <div class="campaigns-grid">
+        <!-- Card 1 -->
+        <div class="campaign-card glass-card reveal-on-scroll">
+          <div class="camp-placeholder font-awesome-cover"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div class="camp-body">
+            <h3>Scholarship Fund 2026</h3>
+            <p>Providing high school scholarships and mentorship programs to rural girls who show outstanding academics.</p>
+            <div class="progress-bar-container">
+              <div class="progress-bar-fill" style="width: 72%;"></div>
+            </div>
+            <div class="camp-funding">
+              <span>Raised: $14,400</span>
+              <span>Goal: $20,000</span>
+            </div>
+            <button class="btn-primary camp-donate-btn" data-target-name="Scholarship Fund">Sponsor This</button>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="campaign-card glass-card reveal-on-scroll reveal-delay-1">
+          <div class="campaign-card glass-card reveal-on-scroll reveal-delay-1">
+            <div class="camp-placeholder font-awesome-cover alt-color"><i class="fa-solid fa-prescription-bottle-medical"></i></div>
+            <div class="camp-body">
+              <h3>Pediatric Medicine Supplies</h3>
+              <p>Funding medicines, vaccines, and basic medical packs for rural clinics caring for low-income babies.</p>
+              <div class="progress-bar-container">
+                <div class="progress-bar-fill" style="width: 45%;"></div>
+              </div>
+              <div class="camp-funding">
+                <span>Raised: $6,750</span>
+                <span>Goal: $15,000</span>
+              </div>
+              <button class="btn-primary camp-donate-btn" data-target-name="Pediatric Medicine">Sponsor This</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Donor Testimonials -->
+    <section class="donor-testimonials-section">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-subtitle">Donor Testimonial</span>
+          <h2 class="section-title">Why Our Supporters Give</h2>
+          <p class="section-desc">Trust is our primary asset. Here's why institutional partners back Stackly Foundation.</p>
+        </div>
+        <div class="donor-testimonials-grid">
+          <div class="glass-card donor-testimonial-card reveal-on-scroll">
+            <p class="donor-testimonial-text">"Knowing that my corporate contribution is fully tracked on the user dashboard gives me confidence. I can verify every school built and every borehole commissioned."</p>
+            <h4>Amanda Vance</h4>
+            <p class="donor-title">Partner, Blue Ridge Capital</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: Frequently Asked Questions -->
+    <section class="donation-faq-section container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-subtitle">FAQ</span>
+        <h2 class="section-title">Common Questions</h2>
+        <p class="section-desc">Here are direct answers about how our donations are processed and checked.</p>
+      </div>
+      <div class="faq-list">
+        <div class="glass-card faq-item reveal-on-scroll">
+          <div class="faq-question">
+            <h3>Is my donation tax-deductible?</h3>
+            <i class="fa-solid fa-plus faq-toggle-icon"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Yes. Stackly Foundation is a registered 501(c)(3) NGO organization. You will receive a tax receipt by email immediately after donating.</p>
+          </div>
+        </div>
+        <div class="glass-card faq-item reveal-on-scroll">
+          <div class="faq-question">
+            <h3>Can I cancel or change a monthly donation?</h3>
+            <i class="fa-solid fa-plus faq-toggle-icon"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Absolutely. You can log into your User Dashboard at any time to adjust, pause, or cancel your monthly donation subscription instantly.</p>
+          </div>
+        </div>
+        <div class="glass-card faq-item reveal-on-scroll">
+          <div class="faq-question">
+            <h3>How transparent are our programmatic audits?</h3>
+            <i class="fa-solid fa-plus faq-toggle-icon"></i>
+          </div>
+          <div class="faq-answer">
+            <p>We publish detailed annual financial reports audit ledgers online. We ensure that administrative costs are strictly restricted to 8% or lower of total inflows.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: Become a Sponsor -->
+    <section class="sponsor-section container">
+      <div class="glass-card sponsor-card reveal-on-scroll">
+        <h2>Become a Corporate Sponsor</h2>
+        <p>Partner with Stackly Foundation to boost your brand's social impact index. We provide custom audit metrics, tax benefits, and quarterly progress updates from the field.</p>
+        <div class="sponsor-buttons">
+          <a href="contact.html" class="btn-primary">Contact Partnership Desk</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-main">
+    <div class="footer-container">
+      <div class="footer-brand-section">
+        <a href="index.html" class="footer-brand">
+          <i class="fa-solid fa-hands-holding-child"></i>
+          <span class="navbar-logo-text">Stackly</span>
+        </a>
+        <p class="footer-desc">Empowering underprivileged families and building resilient communities through education, emergency healthcare, and clean nutrition.</p>
+        <div class="footer-socials">
+          <a href="404.html" class="footer-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="404.html" class="footer-social-link" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="404.html" class="footer-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="404.html" class="footer-social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h4 class="footer-title">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Our Services</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4 class="footer-title">Causes</h4>
+        <ul class="footer-links">
+          <li><a href="donation.html">Education Funds</a></li>
+          <li><a href="donation.html">Disaster Relief</a></li>
+          <li><a href="donation.html">Food Distribution</a></li>
+          <li><a href="donation.html">Healthcare Support</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column footer-newsletter-section">
+        <h4 class="footer-title">Newsletter</h4>
+        <p class="footer-newsletter-text">Stay updated on our latest impacts and volunteer opportunities.</p>
+        <form class="footer-newsletter-form" id="newsletter-form">
+          <input type="email" class="footer-newsletter-input" placeholder="Your email address" aria-label="Your email address" required>
+          <button type="submit" class="footer-newsletter-btn" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Stackly Foundation. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="404.html">Privacy Policy</a>
+        <a href="404.html">Terms & Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global JavaScript -->
+  <script src="js/global.js"></script>
+  <!-- Page Specific JavaScript -->
+  <script src="js/donation.js"></script>
+</body>
+</html>

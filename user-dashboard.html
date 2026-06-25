@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Dashboard | Stackly Foundation</title>
+  <meta name="description" content="Manage your donations, track volunteer activities, view earned badges, and customize your profile setting.">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Global Stylesheet -->
+  <link rel="stylesheet" href="css/global.css">
+  <!-- Page Specific Stylesheet -->
+  <link rel="stylesheet" href="css/user-dashboard.css">
+</head>
+<body>
+  <!-- Page Loader -->
+  <div id="loader-wrapper">
+    <div class="loader-spinner"></div>
+    <div class="loader-logo">Stackly Foundation</div>
+  </div>
+
+  <!-- Dashboard Container -->
+  <div class="dashboard-wrapper">
+    <!-- Sidebar Navigation -->
+    <aside class="db-sidebar">
+      <div class="sidebar-brand">
+        <a href="index.html">
+          <i class="fa-solid fa-hands-holding-child"></i>
+          <span>Stackly</span>
+        </a>
+      </div>
+      <nav class="sidebar-nav-menu">
+        <button class="db-nav-link active" data-tab="overview"><i class="fa-solid fa-chart-line"></i> Overview</button>
+        <button class="db-nav-link" data-tab="causes"><i class="fa-solid fa-heart"></i> Saved Causes</button>
+        <button class="db-nav-link" data-tab="activities"><i class="fa-solid fa-people-carry-box"></i> Volunteer</button>
+        <button class="db-nav-link" data-tab="events"><i class="fa-solid fa-calendar-days"></i> Events</button>
+        <button class="db-nav-link" data-tab="settings"><i class="fa-solid fa-sliders"></i> Settings</button>
+      </nav>
+      <div class="sidebar-footer">
+        <button class="db-nav-link theme-toggle-sidebar" id="sidebar-theme-toggle"><i class="fa-solid fa-circle-half-stroke"></i> Theme</button>
+<button class="db-nav-link logout-btn" id="db-logout-btn" onclick="window.location.href='login.html'">
+  <i class="fa-solid fa-sign-out-alt"></i> Logout
+</button>
+      </div>
+    </aside>
+
+    <!-- Main Content Panel -->
+    <main class="db-main-content">
+      <!-- Mobile header bar -->
+      <header class="db-mobile-header">
+        <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle Sidebar"><i class="fa-solid fa-bars"></i></button>
+        <span class="mobile-header-brand">Stackly Portal</span>
+        <button id="mobile-theme-toggle" class="mobile-theme-btn" aria-label="Toggle Theme"><i class="fa-solid fa-moon"></i></button>
+      </header>
+
+      <!-- Panel: Overview (Default) -->
+      <section class="db-panel active" id="panel-overview">
+        <!-- Welcome Banner -->
+        <div class="db-banner glass-card reveal-on-scroll">
+          <div class="banner-text">
+            <h2>Welcome Back, <span id="user-display-name">Jane Doe</span>!</h2>
+            <p>Your combined contributions have directly financed clean water channels for 16 families. Thank you for your kindness!</p>
+          </div>
+          <div class="banner-badge-box floating-element">
+            <i class="fa-solid fa-shield-heart banner-badge-icon"></i>
+          </div>
+        </div>
+
+        <div class="db-overview-grid">
+          <!-- User Profile Card -->
+          <div class="glass-card profile-card reveal-on-scroll">
+            <h3><i class="fa-solid fa-circle-user"></i> My Profile</h3>
+            <div class="profile-avatar-ph"><i class="fa-solid fa-user-ninja"></i></div>
+            <div class="profile-meta-details">
+              <h4>Jane Doe</h4>
+              <span class="donor-badge-level">Golden Heart Donor</span>
+              <p>Email: <strong>jane@domain.com</strong></p>
+              <p>Member Since: <strong>June 2026</strong></p>
+            </div>
+          </div>
+
+          <!-- Notifications -->
+          <div class="glass-card notifications-card reveal-on-scroll">
+            <h3><i class="fa-solid fa-bell"></i> Notifications</h3>
+            <div class="notifications-list">
+              <div class="notif-item">
+                <i class="fa-solid fa-circle-check notif-icon-success"></i>
+                <div class="notif-content">
+                  <p>Donation receipt generated for $50.</p>
+                  <span>2 hours ago</span>
+                </div>
+              </div>
+              <div class="notif-item">
+                <i class="fa-solid fa-envelope-open-text notif-icon-info"></i>
+                <div class="notif-content">
+                  <p>Turkana Borehole progress report published.</p>
+                  <span>1 day ago</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Donation History -->
+        <div class="glass-card donation-history-card reveal-on-scroll">
+          <h3><i class="fa-solid fa-receipt"></i> Donation History</h3>
+          <div class="table-responsive">
+            <table class="db-table">
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Campaign Cause</th>
+                  <th>Frequency</th>
+                  <th>Amount</th>
+                  <th>Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>June 24, 2026</td>
+                  <td>Scholarship Fund 2026</td>
+                  <td>Monthly</td>
+                  <td><strong>$50.00</strong></td>
+                  <td><span class="status-tag success">Completed</span></td>
+<td>
+  <button class="btn-invoice" onclick="window.location.href='404.html'">
+    <i class="fa-solid fa-download"></i> Receipt
+  </button>
+</td>
+                </tr>
+                <tr>
+                  <td>June 02, 2026</td>
+                  <td>Emergency Water Boreholes</td>
+                  <td>One-Time</td>
+                  <td><strong>$150.00</strong></td>
+                  <td><span class="status-tag success">Completed</span></td>
+<td>
+  <button class="btn-invoice" onclick="window.location.href='404.html'">
+    <i class="fa-solid fa-download"></i> Receipt
+  </button>
+</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Achievement Badges -->
+        <div class="glass-card badges-card reveal-on-scroll">
+          <h3><i class="fa-solid fa-medal"></i> Earned Badges</h3>
+          <div class="badges-flex-container">
+            <div class="badge-item" data-tooltip="Awarded for making your first donation.">
+              <i class="fa-solid fa-hand-holding-heart badge-icon"></i>
+              <span>First Spark</span>
+            </div>
+            <div class="badge-item" data-tooltip="Awarded for supporting monthly campaigns.">
+              <i class="fa-solid fa-calendar-check badge-icon icon-emerald"></i>
+              <span>Pillar Builder</span>
+            </div>
+            <div class="badge-item locked" data-tooltip="Awarded for over $500 total contributions.">
+              <i class="fa-solid fa-crown badge-icon"></i>
+              <span>Patron Crown</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Panel: Saved Causes -->
+      <section class="db-panel" id="panel-causes">
+        <div class="panel-header">
+          <h2>Saved Causes</h2>
+          <p>Campaigns you have bookmarked for tracking or potential future sponsorships.</p>
+        </div>
+        <div class="db-causes-grid">
+          <div class="cause-card glass-card">
+            <div class="camp-placeholder font-awesome-cover alt-color"><i class="fa-solid fa-faucet-drip"></i></div>
+            <div class="camp-body">
+              <h3>Construct 10 Deepwater Boreholes</h3>
+              <div class="progress-bar-container">
+                <div class="progress-bar-fill" style="width: 48%;"></div>
+              </div>
+              <div class="camp-funding">
+                <span>Raised: $9,600</span>
+                <span>Goal: $20,000</span>
+              </div>
+              <a href="donation.html" class="btn-primary">Support Now</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Panel: Volunteer Activities -->
+      <section class="db-panel" id="panel-activities">
+        <div class="panel-header">
+          <h2>Volunteer Activities</h2>
+          <p>Manage and audit your registered community programs and volunteer operations.</p>
+        </div>
+        <div class="glass-card volunteer-history">
+          <h3>Registered Campaigns</h3>
+          <ul class="activities-list">
+            <li class="activity-item">
+              <div class="act-details">
+                <h4>Teaching assistant</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Baringo Learning Hub</p>
+              </div>
+              <span class="status-tag success">Approved</span>
+            </li>
+            <li class="activity-item">
+              <div class="act-details">
+                <h4>Relief Food packing team</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Nairobi Warehouse Depot</p>
+              </div>
+              <span class="status-tag warning">Pending</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Panel: Upcoming Events -->
+      <section class="db-panel" id="panel-events">
+        <div class="panel-header">
+          <h2>Registered Events</h2>
+          <p>Calendar events you have signed up to attend.</p>
+        </div>
+        <div class="db-events-list">
+          <div class="glass-card event-row-card">
+            <div class="event-row-date">
+              <span class="day">12</span>
+              <span class="month">Jul</span>
+            </div>
+            <div class="event-row-info">
+              <h3>Annual Charity Marathon Run</h3>
+              <p><i class="fa-solid fa-clock"></i> 8:00 AM | Central Park Entrance</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Panel: Account Settings -->
+      <section class="db-panel" id="panel-settings">
+        <div class="panel-header">
+          <h2>Account Settings</h2>
+          <p>Change your contact information and customize portal settings.</p>
+        </div>
+        <div class="glass-card settings-card">
+          <form class="settings-form" id="settings-form-element">
+            <div class="settings-form-group">
+              <label for="settings-username">Display Name</label>
+              <input type="text" id="settings-username" class="settings-input" value="Jane Doe" required>
+            </div>
+            <div class="settings-form-group">
+              <label for="settings-email">Email Address</label>
+              <input type="email" id="settings-email" class="settings-input" value="jane@domain.com" required>
+            </div>
+            <div class="settings-form-group">
+              <label for="settings-password">Change Password</label>
+              <input type="password" id="settings-password" class="settings-input" placeholder="Type new password">
+            </div>
+            <button type="submit" class="btn-primary save-settings-btn">Save Adjustments</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Global JavaScript -->
+  <script src="js/global.js"></script>
+  <!-- Page Specific JavaScript -->
+  <script src="js/user-dashboard.js"></script>
+</body>
+</html>

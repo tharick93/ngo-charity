@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stackly Foundation | Empowering Communities, Saving Lives</title>
+  <meta name="description" content="Stackly Foundation is a modern, trusted NGO dedicated to education, food distribution, child welfare, healthcare, and disaster relief. Join us as a volunteer or donor today.">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Global Stylesheet -->
+  <link rel="stylesheet" href="css/global.css">
+  <!-- Page Specific Stylesheet -->
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+  <!-- Page Loader -->
+  <div id="loader-wrapper">
+    <div class="loader-spinner"></div>
+    <div class="loader-logo">Stackly Foundation</div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="navbar-header">
+    <div class="navbar-container">
+      <a href="index.html" class="navbar-brand" aria-label="Stackly Foundation Home">
+        <i class="fa-solid fa-hands-holding-child"></i>
+        <span class="navbar-logo-text">Stackly</span>
+      </a>
+      
+      <nav class="navbar-nav">
+        <ul class="nav-menu" id="navbar-nav-menu">
+          <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="donation.html" class="nav-link">Donation</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+          <li class="nav-item"><a href="signup.html" class="nav-link">Sign Up</a></li>
+
+        </ul>
+      </nav>
+
+      <div class="navbar-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+          <i class="fa-solid fa-sun"></i>
+        </button>
+        <a href="login.html" class="nav-cta-btn">Login</a>
+        <button class="hamburger" id="hamburger-menu" aria-label="Toggle Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Section 1: Hero Section with animated background -->
+    <section class="hero-section">
+      <div class="hero-bg-animations">
+        <div class="bubble bubble-1"></div>
+        <div class="bubble bubble-2"></div>
+        <div class="bubble bubble-3"></div>
+      </div>
+      <div class="hero-container">
+        <div class="hero-content reveal-on-scroll">
+          <span class="hero-badge"><i class="fa-solid fa-heart-pulse"></i> Hope for Humanity</span>
+          <h1 class="hero-title">Giving is the greatest act of <span class="typing-text">grace</span></h1>
+          <p class="hero-subtitle">At Stackly Foundation, we bridge the gap between hope and reality. Together, we build a future where every child has a school and every community has clean water.</p>
+          <div class="hero-buttons">
+            <a href="donation.html" class="btn-primary">Explore Campaigns <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="about.html" class="btn-secondary">Learn More</a>
+          </div>
+        </div>
+        <div class="hero-image-card reveal-on-scroll reveal-delay-2">
+          <div class="glass-card hero-glass-box">
+            <div class="impact-metric">
+              <i class="fa-solid fa-globe"></i>
+              <div>
+                <h4>15+ Countries</h4>
+                <p>Global Impact Operations</p>
+              </div>
+            </div>
+            <div class="impact-metric">
+              <i class="fa-solid fa-children"></i>
+              <div>
+                <h4>120K+ Lives</h4>
+                <p>Nourished and Educated</p>
+              </div>
+            </div>
+            <div class="hero-featured-quote">
+              <p>"We make a living by what we get, but we make a life by what we give."</p>
+              <span>— Winston Churchill</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Mission Statement -->
+    <section class="mission-section container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-subtitle">What We Do</span>
+        <h2 class="section-title">Our Sacred Mission</h2>
+        <p class="section-desc">We dedicated our efforts to providing sustainable aid, education, healthcare, and livelihood support to underprivileged societies worldwide.</p>
+      </div>
+      <div class="mission-grid">
+        <div class="glass-card mission-card reveal-on-scroll reveal-delay-1">
+          <div class="mission-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <h3>Education for All</h3>
+          <p>Building libraries, supply lines, and schools to secure a brighter educational foundation for rural children.</p>
+        </div>
+        <div class="glass-card mission-card reveal-on-scroll reveal-delay-2">
+          <div class="mission-icon"><i class="fa-solid fa-bowl-food"></i></div>
+          <h3>Nutritional Care</h3>
+          <p>Distributing clean grains and daily balanced meals to remote settlements suffering from hunger crises.</p>
+        </div>
+        <div class="glass-card mission-card reveal-on-scroll reveal-delay-3">
+          <div class="mission-icon"><i class="fa-solid fa-hand-holding-medical"></i></div>
+          <h3>Emergency Health</h3>
+          <p>Setting up pediatric mobile clinics, medical supplies, and basic maternal healthcare services.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Vision Section -->
+    <section class="vision-section">
+      <div class="container vision-container">
+        <div class="vision-image reveal-on-scroll">
+          <div class="vision-geometric-bg"></div>
+          <div class="vision-img-frame">
+            <i class="fa-solid fa-lightbulb vision-center-icon floating-element"></i>
+          </div>
+        </div>
+        <div class="vision-content reveal-on-scroll reveal-delay-2">
+          <span class="section-subtitle">Our Vision</span>
+          <h2 class="section-title">A World of Equal Opportunities</h2>
+          <p class="section-desc">Our vision is to build an inclusive society where access to clean water, sound health, and modern skill-training is never constrained by birthplace or socioeconomic background.</p>
+          <ul class="vision-list">
+            <li><i class="fa-solid fa-circle-check"></i> Sustainable local infrastructure operations.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Empowering women through technical workshops.</li>
+            <li><i class="fa-solid fa-circle-check"></i> 100% transparent use of donation contributions.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Impact Statistics Counter -->
+    <section class="stats-section">
+      <div class="container stats-grid">
+        <div class="stat-item reveal-on-scroll">
+          <h3 class="stat-number" data-target="2400000">$0</h3>
+          <p class="stat-label">Total Donations Raised</p>
+        </div>
+        <div class="stat-item reveal-on-scroll reveal-delay-1">
+          <h3 class="stat-number" data-target="15400">0</h3>
+          <p class="stat-label">Volunteers Globally</p>
+        </div>
+        <div class="stat-item reveal-on-scroll reveal-delay-2">
+          <h3 class="stat-number" data-target="120000">0</h3>
+          <p class="stat-label">Lives Positively Impacted</p>
+        </div>
+        <div class="stat-item reveal-on-scroll reveal-delay-3">
+          <h3 class="stat-number" data-target="450">0</h3>
+          <p class="stat-label">Projects Completed</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Featured Causes -->
+    <section class="causes-section container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-subtitle">Urgent Campaigns</span>
+        <h2 class="section-title">Featured Causes</h2>
+        <p class="section-desc">Every donation helps a life. Please support our critical initiatives that require immediate backing.</p>
+      </div>
+      <div class="causes-grid">
+        <!-- Cause 1 -->
+        <div class="cause-card glass-card reveal-on-scroll reveal-delay-1">
+          <div class="cause-img-placeholder font-awesome-cover">
+            <i class="fa-solid fa-school"></i>
+          </div>
+          <div class="cause-body">
+            <span class="cause-category">Education</span>
+            <h3>Build High School in Rural Kenya</h3>
+            <p>Help us build state-of-the-art computer labs, classrooms, and sanitations for 400+ rural youths.</p>
+            <div class="progress-bar-container">
+              <div class="progress-bar-fill" style="width: 75%;"></div>
+            </div>
+            <div class="cause-funding">
+              <span>Raised: <strong>$18,750</strong></span>
+              <span>Goal: <strong>$25,000</strong></span>
+            </div>
+            <a href="donation.html" class="btn-primary cause-btn">Donate Today</a>
+          </div>
+        </div>
+        <!-- Cause 2 -->
+        <div class="cause-card glass-card reveal-on-scroll reveal-delay-2">
+          <div class="cause-img-placeholder font-awesome-cover alt-color">
+            <i class="fa-solid fa-faucet-drip"></i>
+          </div>
+          <div class="cause-body">
+            <span class="cause-category">Clean Water</span>
+            <h3>Construct 10 Deepwater Boreholes</h3>
+            <p>Over 10,000 people in arid villages lack drinkable water. Your aid creates permanent water pumps.</p>
+            <div class="progress-bar-container">
+              <div class="progress-bar-fill" style="width: 48%;"></div>
+            </div>
+            <div class="cause-funding">
+              <span>Raised: <strong>$9,600</strong></span>
+              <span>Goal: <strong>$20,000</strong></span>
+            </div>
+            <a href="donation.html" class="btn-primary cause-btn">Donate Today</a>
+          </div>
+        </div>
+        <!-- Cause 3 -->
+        <div class="cause-card glass-card reveal-on-scroll reveal-delay-3">
+          <div class="cause-img-placeholder font-awesome-cover alt-color-2">
+            <i class="fa-solid fa-hospital-user"></i>
+          </div>
+          <div class="cause-body">
+            <span class="cause-category">Healthcare</span>
+            <h3>Pediatric Heart Surgery Emergency</h3>
+            <p>Funding complex operations and pediatric health procedures for babies born in low-income families.</p>
+            <div class="progress-bar-container">
+              <div class="progress-bar-fill" style="width: 90%;"></div>
+            </div>
+            <div class="cause-funding">
+              <span>Raised: <strong>$27,000</strong></span>
+              <span>Goal: <strong>$30,000</strong></span>
+            </div>
+            <a href="donation.html" class="btn-primary cause-btn">Donate Today</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Donation Progress Section -->
+    <section class="featured-progress-section">
+      <div class="container progress-feature-container">
+        <div class="progress-feature-content reveal-on-scroll">
+          <span class="section-subtitle">Live Campaign Focus</span>
+          <h2>Winter Clothing & Nutrition Drive</h2>
+          <p>We are launching an urgent campaign to secure thermal gear, dry rations, and basic medicines for refugees facing sub-zero winters. Time is critical.</p>
+          <div class="progress-radial-wrapper">
+            <div class="radial-details">
+              <div class="radial-bar" data-progress="82">
+                <svg>
+                  <circle cx="70" cy="70" r="60"></circle>
+                  <circle cx="70" cy="70" r="60" class="progress-circle-fill"></circle>
+                </svg>
+                <div class="radial-number">82%</div>
+              </div>
+              <div class="radial-text">
+                <h4>82% Funding Reached</h4>
+                <p>Only $8,000 needed to initiate procurement and dispatch trucks.</p>
+              </div>
+            </div>
+          </div>
+          <a href="donation.html" class="btn-primary">Back This Campaign</a>
+        </div>
+        <div class="progress-feature-graphic reveal-on-scroll reveal-delay-2">
+          <div class="truck-box glass-card floating-element">
+            <i class="fa-solid fa-truck-moving"></i>
+            <div>
+              <h4>Dispatch Ready</h4>
+              <p>Supplies loaded for delivery.</p>
+            </div>
+          </div>
+          <div class="health-box glass-card">
+            <i class="fa-solid fa-house-medical-flag"></i>
+            <div>
+              <h4>Medical Aid</h4>
+              <p>5 Clinics on alert.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Volunteer Opportunities -->
+    <section class="volunteer-section container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-subtitle">Become a Hero</span>
+        <h2 class="section-title">Volunteer Opportunities</h2>
+        <p class="section-desc">Join our passionate squad of change-makers. Lend your skills and experience to restore hope.</p>
+      </div>
+      <div class="volunteer-grid">
+        <div class="glass-card volunteer-card reveal-on-scroll reveal-delay-1">
+          <div class="vol-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+          <h3>Teaching assistant</h3>
+          <p>Teach basic mathematics, writing, and speaking skills at our partner community hubs.</p>
+          <span class="vol-loc"><i class="fa-solid fa-location-dot"></i> Remote / Local</span>
+          <a href="signup.html" class="btn-secondary vol-btn">Join Us</a>
+        </div>
+        <div class="glass-card volunteer-card reveal-on-scroll reveal-delay-2">
+          <div class="vol-icon"><i class="fa-solid fa-parachute-box"></i></div>
+          <h3>Disaster Response</h3>
+          <p>Help pack, sort, and distribute relief packages to affected families during emergency events.</p>
+          <span class="vol-loc"><i class="fa-solid fa-location-dot"></i> Global Response Units</span>
+          <a href="signup.html" class="btn-secondary vol-btn">Join Us</a>
+        </div>
+        <div class="glass-card volunteer-card reveal-on-scroll reveal-delay-3">
+          <div class="vol-icon"><i class="fa-solid fa-code"></i></div>
+          <h3>Tech & Design Help</h3>
+          <p>Lend your digital programming, web designing, and writing skills to amplify the NGO's voice.</p>
+          <span class="vol-loc"><i class="fa-solid fa-location-dot"></i> Virtual</span>
+          <a href="signup.html" class="btn-secondary vol-btn">Join Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Success Stories -->
+    <section class="success-stories-section">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-subtitle">Impact Realized</span>
+          <h2 class="section-title">Stories of Triumph</h2>
+          <p class="section-desc">See how your donations have completely changed the life trajectories of these beautiful souls.</p>
+        </div>
+        <div class="success-slider-wrapper reveal-on-scroll">
+          <div class="success-card glass-card active">
+            <div class="success-quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+            <p class="success-story-text">"Before Stackly Foundation constructed a clean borehole near our village, I had to walk 6km every morning to fetch water. Now, I have extra time to study and my grades have risen!"</p>
+            <div class="success-author">
+              <i class="fa-solid fa-child-reaching author-avatar"></i>
+              <div>
+                <h4>Amara Kiprop</h4>
+                <p>Student, Baringo County</p>
+              </div>
+            </div>
+          </div>
+          <!-- Slides can be toggled by JS -->
+          <div class="success-controls">
+            <button class="slide-ctrl-btn active" data-slide="0"></button>
+            <button class="slide-ctrl-btn" data-slide="1"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: Testimonials -->
+    <section class="testimonials-section container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-subtitle">Supporter Feedback</span>
+        <h2 class="section-title">Words from Our Donors</h2>
+        <p class="section-desc">Read opinions from our valued donors, institutional partners, and long-standing volunteers.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="glass-card testimonial-card reveal-on-scroll">
+          <p class="testimonial-txt">"Stackly’s transparency standard is world-class. I get immediate updates, receipts, and photos of where my $50 monthly contribution goes. I highly trust them."</p>
+          <div class="testimonial-profile">
+            <div class="avatar-ph"><i class="fa-solid fa-user-tie"></i></div>
+            <div>
+              <h4>Jonathan Reynolds</h4>
+              <p>Corporate Sponsor</p>
+            </div>
+          </div>
+        </div>
+        <div class="glass-card testimonial-card reveal-on-scroll reveal-delay-1">
+          <p class="testimonial-txt">"Volunteering during the Disaster Relief Campaign opened my eyes. Stackly’s logistical management is outstanding, and they ensure every box reaches real people."</p>
+          <div class="testimonial-profile">
+            <div class="avatar-ph"><i class="fa-solid fa-user-nurse"></i></div>
+            <div>
+              <h4>Dr. Lisa Chen</h4>
+              <p>Volunteer Doctor</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: Team Members -->
+    <section class="team-section container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-subtitle">Who We Are</span>
+        <h2 class="section-title">Leadership Team</h2>
+        <p class="section-desc">Meet the dedicated visionaries and strategists guiding our global operations.</p>
+      </div>
+      <div class="team-grid">
+        <div class="glass-card team-card reveal-on-scroll reveal-delay-1">
+          <div class="team-avatar-box"><i class="fa-solid fa-user-astronaut"></i></div>
+          <h3>Daniel Vance</h3>
+          <p class="team-role">Founder & Executive Director</p>
+          <div class="team-social">
+            <a href="404.html"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="404.html"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="glass-card team-card reveal-on-scroll reveal-delay-2">
+          <div class="team-avatar-box alt-avatar"><i class="fa-solid fa-user-ninja"></i></div>
+          <h3>Sarah Jenkins</h3>
+          <p class="team-role">Head of Global Programs</p>
+          <div class="team-social">
+            <a href="404.html"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="404.html"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="glass-card team-card reveal-on-scroll reveal-delay-3">
+          <div class="team-avatar-box alt-avatar-2"><i class="fa-solid fa-user-shield"></i></div>
+          <h3>Marcus Sterling</h3>
+          <p class="team-role">Finance & Compliance Officer</p>
+          <div class="team-social">
+            <a href="404.html"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="404.html"><i class="fa-brands fa-github"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 11: NGO Partners -->
+    <section class="partners-section">
+      <div class="container">
+        <h4 class="partners-heading reveal-on-scroll">Trusted By Leading Alliances</h4>
+        <div class="partners-slider-track">
+          <div class="partners-slider">
+            <div class="partner-logo"><i class="fa-solid fa-handshake"></i> Alliance</div>
+            <div class="partner-logo"><i class="fa-solid fa-globe"></i> World Aid</div>
+            <div class="partner-logo"><i class="fa-solid fa-medal"></i> Global Care</div>
+            <div class="partner-logo"><i class="fa-solid fa-building-ngo"></i> Mercy Corps</div>
+            <div class="partner-logo"><i class="fa-solid fa-circle-h"></i> Health First</div>
+            <!-- Duplicate for infinite scroll -->
+            <div class="partner-logo"><i class="fa-solid fa-handshake"></i> Alliance</div>
+            <div class="partner-logo"><i class="fa-solid fa-globe"></i> World Aid</div>
+            <div class="partner-logo"><i class="fa-solid fa-medal"></i> Global Care</div>
+            <div class="partner-logo"><i class="fa-solid fa-building-ngo"></i> Mercy Corps</div>
+            <div class="partner-logo"><i class="fa-solid fa-circle-h"></i> Health First</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 12: Recent Activities -->
+    <section class="activities-section container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-subtitle">Newsroom</span>
+        <h2 class="section-title">Recent Activities</h2>
+        <p class="section-desc">Catch up on our recent field missions, campaign launches, and operational achievements.</p>
+      </div>
+      <div class="activities-grid">
+        <div class="glass-card activity-card reveal-on-scroll">
+          <div class="activity-badge">Field Update</div>
+          <span class="activity-date">June 20, 2026</span>
+          <h3>Water Wells Commissioned in Turkana</h3>
+          <p>Over 8 completed deepwater water wells are now supplying clean hygiene water to Turkana villages, cutting infections by 60%.</p>
+          <a href="services.html" class="activity-link">Read full report <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="glass-card activity-card reveal-on-scroll reveal-delay-1">
+          <div class="activity-badge relief-badge">Relief Camps</div>
+          <span class="activity-date">June 15, 2026</span>
+          <h3>Emergency Food Tents Set Up</h3>
+          <p>Following flooding events, Stackly disaster crews successfully assembled temporary food distribution tents aiding 3,000+ individuals.</p>
+          <a href="services.html" class="activity-link">Read full report <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 13: Gallery Preview -->
+    <section class="gallery-section container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-subtitle">Visual Proof</span>
+        <h2 class="section-title">Our Impact Gallery</h2>
+        <p class="section-desc">Take a look at captured raw moments showing hope, laughter, and community growth.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item glass-card reveal-on-scroll">
+          <div class="gallery-icon-ph"><i class="fa-solid fa-camera"></i></div>
+          <div class="gallery-overlay">
+            <h4>Clean Water</h4>
+            <p>Baringo Region</p>
+          </div>
+        </div>
+        <div class="gallery-item glass-card reveal-on-scroll reveal-delay-1">
+          <div class="gallery-icon-ph alt-color"><i class="fa-solid fa-heart"></i></div>
+          <div class="gallery-overlay">
+            <h4>Nutrition Supplies</h4>
+            <p>Relief Depot</p>
+          </div>
+        </div>
+        <div class="gallery-item glass-card reveal-on-scroll reveal-delay-2">
+          <div class="gallery-icon-ph alt-color-2"><i class="fa-solid fa-school"></i></div>
+          <div class="gallery-overlay">
+            <h4>Reading Classrooms</h4>
+            <p>Kakuma Camp</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 14: Upcoming Events -->
+    <section class="events-section container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-subtitle">Take Part</span>
+        <h2 class="section-title">Upcoming Events</h2>
+        <p class="section-desc">Register to join our online seminars, regional fundraising run, or regional volunteer meetups.</p>
+      </div>
+      <div class="events-grid">
+        <div class="glass-card event-card reveal-on-scroll">
+          <div class="event-date">
+            <span class="day">12</span>
+            <span class="month">Jul</span>
+          </div>
+          <div class="event-details">
+            <h3>Annual Charity Marathon Run</h3>
+            <p>Participate or sponsor a runner to raise $50,000 for rural libraries.</p>
+            <span class="event-info-span"><i class="fa-solid fa-clock"></i> 8:00 AM | Central Park</span>
+          </div>
+        </div>
+        <div class="glass-card event-card reveal-on-scroll reveal-delay-1">
+          <div class="event-date alt-date">
+            <span class="day">28</span>
+            <span class="month">Jul</span>
+          </div>
+          <div class="event-details">
+            <h3>NGO Transparency Webinar</h3>
+            <p>Tune in to view our audit figures and global project timeline updates.</p>
+            <span class="event-info-span"><i class="fa-solid fa-clock"></i> 3:00 PM | Zoom Video</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 15: Call To Action -->
+    <section class="cta-banner-section">
+      <div class="container">
+        <div class="glass-card cta-banner-card reveal-on-scroll">
+          <h2>Ready to make an everlasting difference?</h2>
+          <p>Join hands with Stackly Foundation. Whether you donate $10 or apply to coordinate local volunteering, you are transforming futures.</p>
+          <div class="cta-buttons">
+            <a href="donation.html" class="btn-primary">Become a Donor <i class="fa-solid fa-coins"></i></a>
+            <a href="signup.html" class="btn-secondary">Apply to Volunteer</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (Section 16: Newsletter inside footer, Section 17: Footer structure) -->
+  <footer class="footer-main">
+    <div class="footer-container">
+      <div class="footer-brand-section">
+        <a href="index.html" class="footer-brand">
+          <i class="fa-solid fa-hands-holding-child"></i>
+          <span class="footer-logo-text">Stackly</span>
+        </a>
+        <p class="footer-desc">Empowering underprivileged families and building resilient communities through education, emergency healthcare, and clean nutrition.</p>
+        <div class="footer-socials">
+          <a href="404.html" class="footer-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="404.html" class="footer-social-link" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="404.html" class="footer-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="404.html" class="footer-social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h4 class="footer-title">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Our Services</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4 class="footer-title">Causes</h4>
+        <ul class="footer-links">
+          <li><a href="donation.html">Education Funds</a></li>
+          <li><a href="donation.html">Disaster Relief</a></li>
+          <li><a href="donation.html">Food Distribution</a></li>
+          <li><a href="donation.html">Healthcare Support</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column footer-newsletter-section">
+        <h4 class="footer-title">Newsletter</h4>
+        <p class="footer-newsletter-text">Stay updated on our latest impacts and volunteer opportunities.</p>
+        <form class="footer-newsletter-form" id="newsletter-form">
+          <input type="email" class="footer-newsletter-input" placeholder="Your email address" aria-label="Your email address" required>
+          <button type="submit" class="footer-newsletter-btn" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Stackly Foundation. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global JavaScript -->
+  <script src="js/global.js"></script>
+  <!-- Page Specific JavaScript -->
+  <script src="js/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+/* ==========================================
+   404 ERROR PORTAL INTERACTIVE PANEL
+   ========================================== */
+.error-page-main {
+  position: relative;
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: var(--bg-primary);
+}
+
+#particles-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: auto; /* Clickable to spawn nodes */
+}
+
+.error-container {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 0 24px;
+}
+
+.error-card {
+  max-width: 480px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 50px 40px;
+}
+
+/* Floating Code Text */
+.error-code-floating {
+  font-family: var(--font-heading);
+  font-size: 8rem;
+  font-weight: 800;
+  line-height: 1;
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: float404 6s ease-in-out infinite;
+  letter-spacing: -2px;
+  filter: drop-shadow(0 10px 20px rgba(var(--color-primary-rgb), 0.15));
+}
+
+@keyframes float404 {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0px); }
+}
+
+.error-card h2 {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.error-card p {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* Pulsing Return button */
+.back-home-btn {
+  padding: 14px 30px;
+  font-size: 0.95rem;
+  margin-top: 10px;
+  animation: pulseButton 2s infinite;
+}
+
+@keyframes pulseButton {
+  0% {
+    box-shadow: 0 0 0 0 rgba(var(--color-primary-rgb), 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(var(--color-primary-rgb), 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(var(--color-primary-rgb), 0);
+  }
+}
+
+/* Responsive shifts */
+@media (max-width: 480px) {
+  .error-card {
+    padding: 30px 20px;
+  }
+  .error-code-floating {
+    font-size: 6rem;
+  }
+  .error-card h2 {
+    font-size: 1.4rem;
+  }
+}

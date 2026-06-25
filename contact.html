@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Stackly Foundation</title>
+  <meta name="description" content="Get in touch with Stackly Foundation. Find our global office addresses, support emails, office hours, and contact form.">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Global Stylesheet -->
+  <link rel="stylesheet" href="css/global.css">
+  <!-- Page Specific Stylesheet -->
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+  <!-- Page Loader -->
+  <div id="loader-wrapper">
+    <div class="loader-spinner"></div>
+    <div class="loader-logo">Stackly Foundation</div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="navbar-header">
+    <div class="navbar-container">
+      <a href="index.html" class="navbar-brand" aria-label="Stackly Foundation Home">
+        <i class="fa-solid fa-hands-holding-child"></i>
+        <span class="navbar-logo-text">Stackly</span>
+      </a>
+      
+      <nav class="navbar-nav">
+        <ul class="nav-menu" id="navbar-nav-menu">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="donation.html" class="nav-link">Donation</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></li>
+          <li class="nav-item"><a href="signup.html" class="nav-link">Sign Up</a></li>
+
+        </ul>
+      </nav>
+
+      <div class="navbar-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+          <i class="fa-solid fa-sun"></i>
+        </button>
+        <a href="login.html" class="nav-cta-btn">Login</a>
+        <button class="hamburger" id="hamburger-menu" aria-label="Toggle Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Section 1: Contact Hero -->
+    <section class="contact-hero-section">
+      <div class="contact-hero-container reveal-on-scroll">
+        <h1>Contact Our Teams</h1>
+        <p>Have questions about donations, volunteering, or corporate sponsorships? Reach out to us directly.</p>
+        <div class="breadcrumbs">
+          <a href="index.html">Home</a> <i class="fa-solid fa-chevron-right"></i> <span>Contact</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Contact Form & Section 3: NGO Information & Section 7: Office Hours & Section 8: Support Info -->
+    <section class="contact-grid-section container">
+      <div class="contact-main-grid">
+        <!-- NGO Info, Support Details, Office Hours -->
+        <div class="contact-details-box reveal-on-scroll">
+          <span class="section-subtitle">Get in Touch</span>
+          <h2>NGO Information</h2>
+          <p>You can contact our support line or visit our central headquarters. We look forward to coordinating with you.</p>
+          
+          <div class="contact-info-list">
+            <div class="info-card glass-card">
+              <i class="fa-solid fa-map-location-dot contact-info-icon"></i>
+              <div>
+                <h4>Main HQ Address</h4>
+                <p>128 Vance Plaza, Suite 400, Nairobi, Kenya</p>
+              </div>
+            </div>
+            <div class="info-card glass-card">
+              <i class="fa-solid fa-phone-volume contact-info-icon"></i>
+              <div>
+                <h4>Phone / Helplines</h4>
+                <p>+254 712 345 678 (Global Support)</p>
+                <p>+1 800 555 STACK (US Sponsor Desk)</p>
+              </div>
+            </div>
+            <div class="info-card glass-card">
+              <i class="fa-solid fa-envelope-open-text contact-info-icon"></i>
+              <div>
+                <h4>Support Information</h4>
+                <p>info@stacklyfoundation.org (General Inquiries)</p>
+                <p>partners@stacklyfoundation.org (Sponsor Desk)</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 7: Office Hours -->
+          <div class="office-hours-box glass-card">
+            <h3><i class="fa-solid fa-clock"></i> Office Hours</h3>
+            <ul class="hours-list">
+              <li><span>Monday – Friday</span> <strong>9:00 AM – 5:00 PM EAT</strong></li>
+              <li><span>Saturday</span> <strong>10:00 AM – 2:00 PM EAT</strong></li>
+              <li><span>Sunday</span> <strong>Closed (Emergency Relief Active)</strong></li>
+            </ul>
+          </div>
+
+          <!-- Section 5: Social Media Links -->
+          <div class="contact-socials-box">
+            <h4>Follow Our Feeds</h4>
+            <div class="social-circles">
+              <a href="404.html" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="404.html" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+              <a href="404.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="404.html" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 2: Contact Form -->
+        <div class="contact-form-box glass-card reveal-on-scroll reveal-delay-2">
+          <h2>Send Us a Message</h2>
+          <p>Fill out the form below and our regional coordinator will reply to you within 24 hours.</p>
+          <form class="contact-form" id="contact-form-element">
+            <div class="form-group">
+              <label for="contact-name">Full Name</label>
+              <input type="text" id="contact-name" class="contact-input" placeholder="e.g. Jane Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" class="contact-input" placeholder="e.g. jane@domain.com" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" class="contact-input" placeholder="How can we help you?" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Your Message</label>
+              <textarea id="contact-message" class="contact-input textarea-input" placeholder="Write your inquiry here..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary form-submit-btn">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    
+
+    <!-- Section 6: FAQ Preview -->
+    <section class="faq-preview-section container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-subtitle">Quick FAQ</span>
+        <h2 class="section-title">Inquiry FAQ</h2>
+        <p class="section-desc">Have a fast question? Read through these simple answers before filling the contact form.</p>
+      </div>
+      <div class="faq-grid">
+        <div class="glass-card faq-card reveal-on-scroll">
+          <h3>How do I join as a volunteer?</h3>
+          <p>Simply navigate to our <a href="signup.html" class="inline-link">Sign Up</a> portal, choose the volunteer interest, and complete the form. Our coordinator will contact you.</p>
+        </div>
+        <div class="glass-card faq-card reveal-on-scroll reveal-delay-1">
+          <h3>Can I sponsor a specific borehole?</h3>
+          <p>Yes. Corporate and individual sponsors can dedicate a clean water well. Please use the partnership email: partners@stacklyfoundation.org.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-main">
+    <div class="footer-container">
+      <div class="footer-brand-section">
+        <a href="index.html" class="footer-brand">
+          <i class="fa-solid fa-hands-holding-child"></i>
+          <span class="navbar-logo-text">Stackly</span>
+        </a>
+        <p class="footer-desc">Empowering underprivileged families and building resilient communities through education, emergency healthcare, and clean nutrition.</p>
+        <div class="footer-socials">
+          <a href="404.html" class="footer-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="404.html" class="footer-social-link" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="404.html" class="footer-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="404.html" class="footer-social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h4 class="footer-title">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Our Services</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4 class="footer-title">Causes</h4>
+        <ul class="footer-links">
+          <li><a href="donation.html">Education Funds</a></li>
+          <li><a href="donation.html">Disaster Relief</a></li>
+          <li><a href="donation.html">Food Distribution</a></li>
+          <li><a href="donation.html">Healthcare Support</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column footer-newsletter-section">
+        <h4 class="footer-title">Newsletter</h4>
+        <p class="footer-newsletter-text">Stay updated on our latest impacts and volunteer opportunities.</p>
+        <form class="footer-newsletter-form" id="newsletter-form">
+          <input type="email" class="footer-newsletter-input" placeholder="Your email address" aria-label="Your email address" required>
+          <button type="submit" class="footer-newsletter-btn" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Stackly Foundation. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="404.html">Privacy Policy</a>
+        <a href="404.html">Terms & Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global JavaScript -->
+  <script src="js/global.js"></script>
+  <!-- Page Specific JavaScript -->
+  <script src="js/contact.js"></script>
+</body>
+</html>

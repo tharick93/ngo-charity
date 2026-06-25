@@ -1,0 +1,340 @@
+/* ==========================================
+   PORTAL LAYOUT & DECORATIONS
+   ========================================== */
+.portal-main {
+  position: relative;
+  min-height: calc(100vh - var(--nav-height));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 60px 0;
+  margin-top: var(--nav-height);
+  background-color: var(--bg-primary);
+}
+
+.portal-bg-decorations {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.glow-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.12;
+}
+
+.orb-1 {
+  width: 350px;
+  height: 350px;
+  background-color: var(--color-primary);
+  top: -50px;
+  left: 10%;
+  animation: floatOrb1 15s infinite alternate ease-in-out;
+}
+
+.orb-2 {
+  width: 400px;
+  height: 400px;
+  background-color: var(--color-secondary);
+  bottom: -100px;
+  right: 10%;
+  animation: floatOrb2 18s infinite alternate ease-in-out;
+}
+
+@keyframes floatOrb1 {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(60px, 40px) scale(1.15); }
+}
+
+@keyframes floatOrb2 {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(-80px, -50px) scale(0.9); }
+}
+
+.portal-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 0 24px;
+}
+
+/* ==========================================
+   GLASS CARD & LOGIN FORM
+   ========================================== */
+.login-card {
+  width: 100%;
+  max-width: 480px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.portal-header {
+  text-align: center;
+}
+
+.portal-header h2 {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+  background: var(--gradient-text);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.portal-header p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+/* ==========================================
+   ROLE SELECTION CARDS
+   ========================================== */
+.role-selection-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.role-label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.role-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.role-card {
+  background: var(--bg-tertiary);
+  border: 1px solid var(--glass-border);
+  padding: 16px;
+  border-radius: var(--border-radius-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  outline: none;
+}
+
+.role-icon {
+  font-size: 1.6rem;
+  color: var(--text-muted);
+  transition: color var(--transition-normal);
+}
+
+.role-card span {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+/* Hover & Active States */
+.role-card:hover {
+  border-color: var(--color-primary);
+}
+
+.role-card.active {
+  background: var(--bg-secondary);
+  border-color: var(--color-primary);
+  box-shadow: 0 4px 15px rgba(var(--color-primary-rgb), 0.15);
+}
+
+.role-card.active .role-icon {
+  color: var(--color-primary);
+}
+
+.role-card.active span {
+  color: var(--color-primary);
+}
+
+/* ==========================================
+   FORM COMPONENT
+   ========================================== */
+.portal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.portal-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.portal-form-group label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.input-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.portal-input {
+  width: 100%;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--glass-border);
+  color: var(--text-primary);
+  padding: 12px 16px 12px 42px;
+  border-radius: var(--border-radius-sm);
+  font-size: 0.92rem;
+  transition: border var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.portal-input:focus {
+  border-color: var(--color-primary);
+  background: var(--bg-secondary);
+  box-shadow: 0 0 0 3px rgba(var(--color-primary-rgb), 0.1);
+}
+
+.password-toggle-eye {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+.password-toggle-eye:hover {
+  color: var(--text-primary);
+}
+
+/* ==========================================
+   FORM OPTIONS (REMEMBER/FORGOT)
+   ========================================== */
+.form-options-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+
+.remember-me-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+}
+
+.remember-me-wrapper input {
+  cursor: pointer;
+}
+
+.portal-link {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.portal-link:hover {
+  text-decoration: underline;
+}
+
+.portal-submit-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  font-size: 0.95rem;
+}
+
+/* ==========================================
+   DIVIDER & SOCIAL MEDIA LOGIN
+   ========================================== */
+.portal-divider {
+  text-align: center;
+  position: relative;
+  margin: 10px 0;
+}
+
+.portal-divider::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background-color: var(--glass-border);
+  z-index: 1;
+}
+
+.portal-divider span {
+  position: relative;
+  z-index: 2;
+  background-color: var(--bg-secondary);
+  padding: 0 15px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* Adjust divider background inside the glass card theme */
+html[data-theme="dark"] .portal-divider span {
+  background-color: #111827; /* Matching dark card background */
+}
+html[data-theme="light"] .portal-divider span {
+  background-color: #fff;
+}
+
+.social-portal-btns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.social-btn {
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.88rem;
+}
+
+.portal-footer-text {
+  text-align: center;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+/* ==========================================
+   RESPONSIVENESS (PORTAL PAGES)
+   ========================================== */
+@media (max-width: 480px) {
+  .login-card {
+    padding: 24px 16px;
+  }
+  .social-portal-btns {
+    grid-template-columns: 1fr;
+  }
+}
