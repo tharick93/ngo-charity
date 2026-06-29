@@ -1,121 +1,478 @@
-document.addEventListener('DOMContentLoaded', () => {
-  // ==========================================
-  // TAB PANEL TOGGLER
-  // ==========================================
-  const navLinks = document.querySelectorAll('.db-nav-link[data-tab]');
-  const panels = document.querySelectorAll('.db-panel');
-  const sidebar = document.querySelector('.db-sidebar');
-  const sidebarToggle = document.getElementById('sidebar-toggle');
+/* ==========================================
+   USER DASHBOARD - PART 1
+========================================== */
 
-  navLinks.forEach(link => {
-    link.addEventListener('click', () => {
-      // Deactivate all links and panels
-      navLinks.forEach(l => l.classList.remove('active'));
-      panels.forEach(p => p.classList.remove('active'));
+document.addEventListener("DOMContentLoaded", () => {
 
-      // Activate selected link and panel
-      link.classList.add('active');
-      const tabName = link.getAttribute('data-tab');
-      const targetPanel = document.getElementById(`panel-${tabName}`);
-      if (targetPanel) {
-        targetPanel.classList.add('active');
-      }
+    /* ===============================
+       ELEMENTS
+    =============================== */
 
-      // Close mobile sidebar if open
-      if (sidebar && sidebar.classList.contains('active')) {
-        sidebar.classList.remove('active');
-      }
-    });
-  });
+    const sidebar = document.querySelector(".db-sidebar");
+    const sidebarToggle = document.getElementById("sidebar-toggle");
+    const overlay = document.getElementById("mobileOverlay");
 
-  // ==========================================
-  // MOBILE SIDEBAR SLIDEOUT TOGGLE
-  // ==========================================
-  if (sidebarToggle && sidebar) {
-    sidebarToggle.addEventListener('click', () => {
-      sidebar.classList.toggle('active');
-    });
-  }
+    const navLinks = document.querySelectorAll(".db-nav-link[data-tab]");
+    const panels = document.querySelectorAll(".db-panel");
 
-  // Close sidebar clicking outside on mobile
-  document.addEventListener('click', (e) => {
-    if (window.innerWidth <= 768 && sidebar && sidebar.classList.contains('active')) {
-      if (!sidebar.contains(e.target) && !sidebarToggle.contains(e.target)) {
-        sidebar.classList.remove('active');
-      }
+    const sidebarThemeToggle = document.getElementById("sidebar-theme-toggle");
+    const mobileThemeToggle = document.getElementById("mobile-theme-toggle");
+
+    /* ===============================
+       SIDEBAR
+    =============================== */
+
+    function openSidebar(){
+
+        if(!sidebar) return;
+
+        sidebar.classList.add("active");
+
+        if(overlay){
+            overlay.classList.add("active");
+        }
+
+        document.body.style.overflow="hidden";
+
     }
-  });
 
-  // ==========================================
-  // SYSTEM THEME TOGGLERS (SIDEBAR / MOBILE)
-  // ==========================================
-  const sidebarThemeToggle = document.getElementById('sidebar-theme-toggle');
-  const mobileThemeToggle = document.getElementById('mobile-theme-toggle');
+    function closeSidebar(){
 
-  const toggleTheme = () => {
-    const activeTheme = document.documentElement.getAttribute('data-theme') || 'light';
-    const newTheme = activeTheme === 'light' ? 'dark' : 'light';
-    document.documentElement.setAttribute('data-theme', newTheme);
-    localStorage.setItem('theme', newTheme);
-  };
+        if(!sidebar) return;
 
-  if (sidebarThemeToggle) {
-    sidebarThemeToggle.addEventListener('click', toggleTheme);
-  }
-  if (mobileThemeToggle) {
-    mobileThemeToggle.addEventListener('click', toggleTheme);
-  }
+        sidebar.classList.remove("active");
 
-  // ==========================================
-  // PROFILE DETAILS & SETTINGS AUTO-FILL
-  // ==========================================
-  const displayNameElements = document.querySelectorAll('#user-display-name, .profile-meta-details h4');
-  const settingsNameInput = document.getElementById('settings-username');
-  const settingsEmailInput = document.getElementById('settings-email');
+        if(overlay){
+            overlay.classList.remove("active");
+        }
 
-  // Fill in email
-  const cachedEmail = localStorage.getItem('registeredEmail');
-  if (settingsEmailInput && cachedEmail) {
-    settingsEmailInput.value = cachedEmail;
-    const profileEmail = document.querySelector('.profile-meta-details p strong');
-    if (profileEmail) profileEmail.textContent = cachedEmail;
-  }
+        document.body.style.overflow="";
 
-  // Save Settings Form
-  const settingsForm = document.getElementById('settings-form-element');
-  if (settingsForm) {
-    settingsForm.addEventListener('submit', (e) => {
-      e.preventDefault();
+    }
 
-      const newName = settingsNameInput.value.trim();
-      const newEmail = settingsEmailInput.value.trim();
+    function toggleSidebar(){
 
-      if (newName === '' || newEmail === '') {
-        showToast('Please fill out Name and Email.', 'error');
-        return;
-      }
+        if(sidebar.classList.contains("active")){
 
-      // Update UI elements
-      displayNameElements.forEach(el => el.textContent = newName);
-      
-      const profileEmail = document.querySelector('.profile-meta-details p strong');
-      if (profileEmail) profileEmail.textContent = newEmail;
+            closeSidebar();
 
-      localStorage.setItem('registeredEmail', newEmail);
-      showToast('Account profile settings successfully updated.', 'success');
+        }else{
+
+            openSidebar();
+
+        }
+
+    }
+
+    if(sidebarToggle){
+
+        sidebarToggle.addEventListener("click",(e)=>{
+
+            e.stopPropagation();
+
+            toggleSidebar();
+
+        });
+
+    }
+
+    if(overlay){
+
+        overlay.addEventListener("click",closeSidebar);
+
+    }
+
+    /* ===============================
+       CLOSE ON OUTSIDE CLICK
+    =============================== */
+
+    document.addEventListener("click",(e)=>{
+
+        if(window.innerWidth>768) return;
+
+        if(!sidebar.classList.contains("active")) return;
+
+        if(
+            !sidebar.contains(e.target) &&
+            !sidebarToggle.contains(e.target)
+        ){
+
+            closeSidebar();
+
+        }
+
     });
-  }
 
-  // ==========================================
-  // PORTAL LOGOUT BUTTON
-  // ==========================================
-  const logoutBtn = document.getElementById('db-logout-btn');
-  if (logoutBtn) {
-    logoutBtn.addEventListener('click', () => {
-      showToast('Logging out. Have a wonderful day!', 'success');
-      setTimeout(() => {
-        window.location.href = 'index.html';
-      }, 1500);
+    /* ===============================
+       ESC KEY
+    =============================== */
+
+    document.addEventListener("keydown",(e)=>{
+
+        if(e.key==="Escape"){
+
+            closeSidebar();
+
+        }
+
     });
-  }
+
+    /* ===============================
+       WINDOW RESIZE
+    =============================== */
+
+    window.addEventListener("resize",()=>{
+
+        if(window.innerWidth>768){
+
+            closeSidebar();
+
+        }
+
+    });
+
+    /* ===============================
+       PANEL SWITCHING
+    =============================== */
+
+    navLinks.forEach(link=>{
+
+        link.addEventListener("click",()=>{
+
+            navLinks.forEach(item=>{
+
+                item.classList.remove("active");
+
+            });
+
+            panels.forEach(panel=>{
+
+                panel.classList.remove("active");
+
+            });
+
+            link.classList.add("active");
+
+            const tab=link.dataset.tab;
+
+            const panel=document.getElementById(`panel-${tab}`);
+
+            if(panel){
+
+                panel.classList.add("active");
+
+            }
+
+            if(window.innerWidth<=768){
+
+                closeSidebar();
+
+            }
+
+        });
+
+    });
+
+    /* ===============================
+       THEME
+    =============================== */
+
+    function setTheme(theme){
+
+        document.documentElement.setAttribute("data-theme",theme);
+
+        localStorage.setItem("theme",theme);
+
+    }
+
+    function toggleTheme(){
+
+        const current=document.documentElement.getAttribute("data-theme") || "light";
+
+        if(current==="light"){
+
+            setTheme("dark");
+
+        }else{
+
+            setTheme("light");
+
+        }
+
+    }
+
+    const savedTheme=localStorage.getItem("theme");
+
+    if(savedTheme){
+
+        setTheme(savedTheme);
+
+    }
+
+    if(sidebarThemeToggle){
+
+        sidebarThemeToggle.addEventListener("click",toggleTheme);
+
+    }
+
+    if(mobileThemeToggle){
+
+        mobileThemeToggle.addEventListener("click",toggleTheme);
+
+    }
+
+});
+/* ==========================================
+   USER DASHBOARD - PART 1
+========================================== */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    /* ===============================
+       ELEMENTS
+    =============================== */
+
+    const sidebar = document.querySelector(".db-sidebar");
+    const sidebarToggle = document.getElementById("sidebar-toggle");
+    const overlay = document.getElementById("mobileOverlay");
+
+    const navLinks = document.querySelectorAll(".db-nav-link[data-tab]");
+    const panels = document.querySelectorAll(".db-panel");
+
+    const sidebarThemeToggle = document.getElementById("sidebar-theme-toggle");
+    const mobileThemeToggle = document.getElementById("mobile-theme-toggle");
+
+    /* ===============================
+       SIDEBAR
+    =============================== */
+
+    function openSidebar(){
+
+        if(!sidebar) return;
+
+        sidebar.classList.add("active");
+
+        if(overlay){
+            overlay.classList.add("active");
+        }
+
+        document.body.style.overflow="hidden";
+
+    }
+
+    function closeSidebar(){
+
+        if(!sidebar) return;
+
+        sidebar.classList.remove("active");
+
+        if(overlay){
+            overlay.classList.remove("active");
+        }
+
+        document.body.style.overflow="";
+
+    }
+
+    function toggleSidebar(){
+
+        if(sidebar.classList.contains("active")){
+
+            closeSidebar();
+
+        }else{
+
+            openSidebar();
+
+        }
+
+    }
+
+    if(sidebarToggle){
+
+        sidebarToggle.addEventListener("click",(e)=>{
+
+            e.stopPropagation();
+
+            toggleSidebar();
+
+        });
+
+    }
+
+    if(overlay){
+
+        overlay.addEventListener("click",closeSidebar);
+
+    }
+
+    /* ===============================
+       CLOSE ON OUTSIDE CLICK
+    =============================== */
+
+    document.addEventListener("click",(e)=>{
+
+        if(window.innerWidth>768) return;
+
+        if(!sidebar.classList.contains("active")) return;
+
+        if(
+            !sidebar.contains(e.target) &&
+            !sidebarToggle.contains(e.target)
+        ){
+
+            closeSidebar();
+
+        }
+
+    });
+
+    /* ===============================
+       ESC KEY
+    =============================== */
+
+    document.addEventListener("keydown",(e)=>{
+
+        if(e.key==="Escape"){
+
+            closeSidebar();
+
+        }
+
+    });
+
+    /* ===============================
+       WINDOW RESIZE
+    =============================== */
+
+    window.addEventListener("resize",()=>{
+
+        if(window.innerWidth>768){
+
+            closeSidebar();
+
+        }
+
+    });
+
+    /* ===============================
+       PANEL SWITCHING
+    =============================== */
+
+    navLinks.forEach(link=>{
+
+        link.addEventListener("click",()=>{
+
+            navLinks.forEach(item=>{
+
+                item.classList.remove("active");
+
+            });
+
+            panels.forEach(panel=>{
+
+                panel.classList.remove("active");
+
+            });
+
+            link.classList.add("active");
+
+            const tab=link.dataset.tab;
+
+            const panel=document.getElementById(`panel-${tab}`);
+
+            if(panel){
+
+                panel.classList.add("active");
+
+            }
+
+            if(window.innerWidth<=768){
+
+                closeSidebar();
+
+            }
+
+        });
+
+    });
+
+    /* ===============================
+       THEME
+    =============================== */
+
+    function setTheme(theme){
+
+        document.documentElement.setAttribute("data-theme",theme);
+
+        localStorage.setItem("theme",theme);
+
+    }
+
+    function toggleTheme(){
+
+        const current=document.documentElement.getAttribute("data-theme") || "light";
+
+        if(current==="light"){
+
+            setTheme("dark");
+
+        }else{
+
+            setTheme("light");
+
+        }
+
+    }
+
+    const savedTheme=localStorage.getItem("theme");
+
+    if(savedTheme){
+
+        setTheme(savedTheme);
+
+    }
+
+    if(sidebarThemeToggle){
+
+        sidebarThemeToggle.addEventListener("click",toggleTheme);
+
+    }
+
+    if(mobileThemeToggle){
+
+        mobileThemeToggle.addEventListener("click",toggleTheme);
+
+    }
+
+});
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuBtn = document.getElementById("sidebar-toggle");
+    const sidebar = document.querySelector(".db-sidebar");
+    const overlay = document.getElementById("mobileOverlay");
+
+    menuBtn.addEventListener("click", function (e) {
+
+        e.stopPropagation();
+
+        sidebar.classList.toggle("active");
+
+        if (overlay) {
+            overlay.classList.toggle("active");
+        }
+
+    });
+
+    if (overlay) {
+
+        overlay.addEventListener("click", function () {
+
+            sidebar.classList.remove("active");
+            overlay.classList.remove("active");
+
+        });
+
+    }
+
 });

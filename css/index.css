@@ -1153,3 +1153,179 @@
     font-size: 2.4rem;
   }
 }
+/* ==========================================
+   MOBILE OVERFLOW FIX
+========================================== */
+
+html,
+body{
+    overflow-x:hidden;
+    width:100%;
+}
+
+.hero-section,
+.vision-section,
+.featured-progress-section,
+.success-stories-section,
+.partners-section,
+.cta-banner-section{
+    overflow:hidden;
+}
+
+.hero-container,
+.vision-container,
+.progress-feature-container,
+.stats-grid,
+.mission-grid,
+.causes-grid,
+.volunteer-grid,
+.team-grid,
+.gallery-grid,
+.events-grid,
+.activities-grid,
+.testimonials-grid{
+    width:100%;
+    max-width:100%;
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width:768px){
+
+    .hero-section{
+        min-height:auto;
+        padding:40px 0;
+    }
+
+    .hero-container,
+    .vision-container,
+    .progress-feature-container{
+        grid-template-columns:1fr;
+        gap:30px;
+    }
+
+    .hero-content{
+        text-align:center;
+        align-items:center;
+    }
+
+    .hero-title{
+        font-size:2.5rem;
+        line-height:1.2;
+    }
+
+    .hero-subtitle{
+        max-width:100%;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+        width:100%;
+    }
+
+    .hero-buttons a{
+        width:100%;
+    }
+
+    .hero-glass-box{
+        width:100%;
+    }
+
+    .vision-image{
+        order:-1;
+    }
+
+    .vision-geometric-bg{
+        width:220px;
+        height:220px;
+    }
+
+    .vision-img-frame{
+        width:200px;
+        height:200px;
+    }
+
+    .radial-details{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .progress-feature-graphic{
+        height:auto;
+        min-height:260px;
+    }
+
+    .truck-box,
+    .health-box{
+        position:static;
+        justify-content:center;
+        margin:15px 0;
+    }
+
+    .success-card{
+        padding:25px;
+    }
+
+    .event-card{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .event-date{
+        min-width:70px;
+    }
+
+    .gallery-item{
+        height:220px;
+    }
+
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width:480px){
+
+    .hero-title{
+        font-size:2rem;
+    }
+
+    .hero-subtitle{
+        font-size:1rem;
+    }
+
+    .bubble{
+        display:none;
+    }
+
+    .stat-number{
+        font-size:2rem;
+    }
+
+    .cta-banner-card{
+        padding:35px 20px;
+    }
+
+    .cta-banner-card h2{
+        font-size:1.8rem;
+    }
+
+    .cta-buttons{
+        flex-direction:column;
+        width:100%;
+    }
+
+    .cta-buttons a{
+        width:100%;
+    }
+
+    .gallery-item{
+        height:180px;
+    }
+
+    .radial-bar,
+    .radial-bar svg{
+        width:120px;
+        height:120px;
+    }
+
+}
